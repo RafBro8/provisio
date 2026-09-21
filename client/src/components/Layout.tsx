@@ -117,6 +117,21 @@ export function Layout() {
               )}
             </div>
           </div>
+
+          {/* A new line rather than a third item in the row above: that row
+              is justify-between with two children, and adding to it would
+              have rearranged what is already there. */}
+          <p className="mt-4 text-sm text-faint dark:text-faint-dark">
+            Designed &amp; Built by{" "}
+            <a
+              href="https://goodlookingdigital.com"
+              target="_blank"
+              rel="noreferrer"
+              className="font-semibold transition-colors hover:text-ink dark:hover:text-ink-dark"
+            >
+              Good Looking Digital
+            </a>
+          </p>
         </div>
       </footer>
     </div>
