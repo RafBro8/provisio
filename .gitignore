@@ -28,3 +28,6 @@ blob-report/
 
 # MongoDB local data volume (if bind-mounted instead of a named volume)
 data/
+
+# TypeScript incremental build artifact
+*.tsbuildinfo
