@@ -8,23 +8,23 @@ services:
     # plain `npm install`/`npm ci` skip devDependencies, but the build step
     # needs typescript and the @types/* packages to run `tsc`. Runtime
     # (`npm start`) only touches compiled JS, so this doesn't affect
-    # production behavior — it's purely a build-time requirement.
+    # production behavior - it's purely a build-time requirement.
     buildCommand: npm ci --include=dev && npm run build
     startCommand: npm start
     healthCheckPath: /api/health
     envVars:
       - key: NODE_ENV
         value: production
-      # The deployed frontend's origin — must match exactly (scheme + host,
+      # The deployed frontend's origin - must match exactly (scheme + host,
       # no trailing slash) since this drives both the CORS allow-list and
       # the cookie's SameSite=None/Secure behavior (see auth.controller.ts).
       # "provisio.vercel.app" was already taken by someone else globally
       # (*.vercel.app names aren't scoped per-account), so Vercel assigned
-      # this project "provisio-ten.vercel.app" instead — confirmed via
+      # this project "provisio-ten.vercel.app" instead - confirmed via
       # `vercel inspect` after the first deploy.
       - key: CLIENT_ORIGIN
         value: https://provisio-ten.vercel.app
-      # Secrets — intentionally not set here. Render will prompt for these
+      # Secrets - intentionally not set here. Render will prompt for these
       # in the dashboard when the blueprint is deployed, so they're never
       # committed to the repo.
       - key: MONGODB_URI

@@ -22,7 +22,7 @@ export function Register() {
     setError(null);
 
     // The `minLength` attribute on the password input covers real browsers,
-    // but isn't a substitute for an explicit check here — form-level
+    // but isn't a substitute for an explicit check here - form-level
     // constraint validation can be bypassed (or, as discovered while adding
     // this component's tests, isn't enforced consistently in every
     // environment), so the same rule the backend enforces is checked here too.

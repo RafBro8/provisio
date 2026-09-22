@@ -159,7 +159,7 @@ describe("provider timezones", () => {
     const dayBefore = futureDate(6).toISOString().slice(0, 10);
 
     // 09:00Z would be inside 08:00-10:00 if hours were read as UTC, but it's
-    // 18:00 in Tokyo — outside working hours.
+    // 18:00 in Tokyo - outside working hours.
     const wrong = await customer.agent
       .post("/api/bookings")
       .send({ providerId: provider.id, serviceId: service._id, startTime: `${date}T09:00:00.000Z` });

@@ -11,7 +11,7 @@ type SortKey = "rating" | "price" | "name";
 const SORTS: { key: SortKey; label: string }[] = [
   { key: "rating", label: "Top rated" },
   { key: "price", label: "Lowest price" },
-  { key: "name", label: "A–Z" },
+  { key: "name", label: "A-Z" },
 ];
 
 /** Providers with no rating or no services sort last rather than first. */
@@ -151,7 +151,7 @@ export function Providers() {
             Find a provider
           </h1>
           <p className="max-w-[520px] text-[17px] leading-relaxed text-muted dark:text-muted-dark">
-            Every time shown is a real opening — pulled from working hours and existing bookings, not a calendar
+            Every time shown is a real opening - pulled from working hours and existing bookings, not a calendar
             someone forgot to update.
           </p>
         </div>
@@ -213,7 +213,7 @@ export function Providers() {
         {!isLoading && !error && visible.length === 0 && (
           <div className="flex flex-col items-start gap-3 border-t border-rule py-10 dark:border-rule-dark">
             {providers.length === 0 ? (
-              <p className="text-muted dark:text-muted-dark">No providers yet — check back soon.</p>
+              <p className="text-muted dark:text-muted-dark">No providers yet - check back soon.</p>
             ) : (
               <>
                 <p className="text-muted dark:text-muted-dark">No providers match “{search.trim()}”.</p>

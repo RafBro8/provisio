@@ -54,7 +54,7 @@ export function SlotPicker({ providerId, serviceId, date, selectedSlot, onSelect
       </p>
     );
   } else {
-    // Only slot buttons carry aria-pressed on the booking page — the e2e
+    // Only slot buttons carry aria-pressed on the booking page - the e2e
     // suite finds them with `main button[aria-pressed]`, so nothing else
     // there should use it.
     body = (

@@ -70,7 +70,7 @@ export function ProviderDashboard() {
           <StatTile label="Upcoming sessions" value={upcoming.length} />
           <StatTile
             label="Next session"
-            value={upcoming[0] ? <span className="text-[1.15rem]">{formatDateTime(upcoming[0].startTime)}</span> : "—"}
+            value={upcoming[0] ? <span className="text-[1.15rem]">{formatDateTime(upcoming[0].startTime)}</span> : "-"}
             detail={upcoming[0] ? upcoming[0].serviceId.name : "Nothing booked yet"}
           />
           <StatTile label="Waiting to be marked complete" value={toComplete.length} />

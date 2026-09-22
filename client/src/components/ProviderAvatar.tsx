@@ -23,7 +23,7 @@ interface ProviderAvatarProps {
   className?: string;
 }
 
-/** Initials on a gradient. Decorative — the name is always shown beside it. */
+/** Initials on a gradient. Decorative - the name is always shown beside it. */
 export function ProviderAvatar({ id, name, className = "h-15 w-15 text-2xl" }: ProviderAvatarProps) {
   return (
     <span

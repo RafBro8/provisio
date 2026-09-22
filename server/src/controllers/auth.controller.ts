@@ -19,7 +19,7 @@ function setAuthCookie(res: Response, userId: string, role: UserRole): void {
     httpOnly: true,
     secure: isProd,
     // Frontend and backend will live on different domains in production
-    // (Vercel + Render), which makes this a cross-site cookie — that
+    // (Vercel + Render), which makes this a cross-site cookie - that
     // requires SameSite=None, which in turn requires Secure=true.
     sameSite: isProd ? "none" : "lax",
     maxAge: AUTH_COOKIE_MAX_AGE_MS,

@@ -76,7 +76,7 @@ export function Tabs<T extends string>({ tabs, active, onChange, label }: TabsPr
   );
 }
 
-/** A headline number: sentence-case label, then the value. No colour — the label says what it is. */
+/** A headline number: sentence-case label, then the value. No colour - the label says what it is. */
 export function StatTile({ label, value, detail }: { label: string; value: ReactNode; detail?: ReactNode }) {
   return (
     <div className={`${CARD_CLASS} flex flex-col gap-1.5 px-5 py-4`}>
@@ -88,7 +88,7 @@ export function StatTile({ label, value, detail }: { label: string; value: React
 }
 
 /**
- * The calendar-page block on the left of a booking row. Decorative — the
+ * The calendar-page block on the left of a booking row. Decorative - the
  * full date and time are in the row's text for screen readers.
  */
 export function DateBlock({ iso, muted }: { iso: string; muted?: boolean }) {

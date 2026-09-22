@@ -11,7 +11,7 @@ healthRouter.get("/", (_req, res) => {
     // Which database this process is actually talking to. The e2e setup
     // checks it, because a leftover server from another session can answer
     // on the same port while pointed at the dev database. Not exposed in
-    // production — nothing outside needs to know it there.
+    // production - nothing outside needs to know it there.
     ...(env.nodeEnv !== "production" && { database: mongoose.connection.name }),
     // Lets a deploy be confirmed from outside: Render keeps the old instance
     // serving if a new one fails to start, so "the site is up" alone doesn't

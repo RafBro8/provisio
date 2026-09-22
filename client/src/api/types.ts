@@ -44,7 +44,7 @@ export interface Slot {
 }
 
 export interface WorkingHoursBlock {
-  dayOfWeek: number; // 0 (Sunday) – 6 (Saturday)
+  dayOfWeek: number; // 0 (Sunday) - 6 (Saturday)
   startTime: string; // 24h "HH:mm"
   endTime: string;
 }
@@ -93,7 +93,7 @@ export interface PopulatedAppointment {
   cancellationReason?: string;
   lateCancellation?: boolean;
   lateReschedule?: boolean;
-  /** Only present on /bookings/mine — whether the customer already reviewed this appointment. */
+  /** Only present on /bookings/mine - whether the customer already reviewed this appointment. */
   hasReview?: boolean;
 }
 

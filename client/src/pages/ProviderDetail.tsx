@@ -393,7 +393,7 @@ export function ProviderDetail() {
                     </p>
                   )}
                   <p className="text-[13px] text-faint dark:text-faint-dark">
-                    — {resolveReviewerName(review.customerId)}, {formatDate(review.createdAt)}
+                    - {resolveReviewerName(review.customerId)}, {formatDate(review.createdAt)}
                   </p>
                 </li>
               ))}

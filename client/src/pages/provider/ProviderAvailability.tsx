@@ -114,7 +114,7 @@ export function ProviderAvailability() {
               value={bio}
               onChange={(e) => setBio(e.target.value)}
               rows={4}
-              placeholder="What you do and who you help — shown on your public page."
+              placeholder="What you do and who you help - shown on your public page."
               className={FIELD_CLASS}
             />
           </label>

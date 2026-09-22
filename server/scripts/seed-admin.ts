@@ -5,7 +5,7 @@ import { env } from "../src/config/env";
 import { User } from "../src/models/User";
 
 // Admin accounts can't be created through the public /auth/register endpoint
-// on purpose (see auth.controller.ts) — this script is the intended way to
+// on purpose (see auth.controller.ts) - this script is the intended way to
 // provision one. Run with `npm run seed:admin` from server/.
 const ADMIN_EMAIL = process.env.SEED_ADMIN_EMAIL ?? "admin@provisio.local";
 const ADMIN_PASSWORD = process.env.SEED_ADMIN_PASSWORD ?? "change-me-now";

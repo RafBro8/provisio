@@ -143,7 +143,7 @@ export async function updateMyProfile(req: Request, res: Response): Promise<void
 
 /**
  * Open slots for one calendar day. `date` is a day on the *customer's*
- * calendar when they send their timezone as `tz` — so "Saturday" means their
+ * calendar when they send their timezone as `tz` - so "Saturday" means their
  * Saturday, however far the provider is from them. Without `tz`, the day is
  * read on the provider's own calendar (how older clients behave).
  */

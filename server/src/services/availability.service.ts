@@ -1,7 +1,7 @@
 import { addDaysIso, dayOfWeekIso, toIsoDate, zonedParts, zonedTimeToUtc } from "../utils/date";
 
 export interface WorkingHoursBlock {
-  dayOfWeek: number; // 0 (Sunday) – 6 (Saturday)
+  dayOfWeek: number; // 0 (Sunday) - 6 (Saturday)
   startTime: string; // 24h "HH:mm", wall-clock time in the provider's timezone
   endTime: string;
 }
@@ -58,7 +58,7 @@ function isWithinTimeOff(date: string, timeOff: TimeOffBlock[]): boolean {
 /**
  * Pure function: given a provider's recurring working hours, time off, and
  * already-booked intervals, returns the open slots on one day of the
- * provider's calendar for a service of a given duration. No I/O — callers
+ * provider's calendar for a service of a given duration. No I/O - callers
  * fetch the inputs from the DB and this just does the interval math, which
  * is what makes it cheap to unit test exhaustively.
  */
@@ -123,7 +123,7 @@ export function computeAvailableSlots(params: ComputeAvailableSlotsParams): Avai
 }
 
 /**
- * The provider's calendar days that overlap [rangeStart, rangeEnd) — usually
+ * The provider's calendar days that overlap [rangeStart, rangeEnd) - usually
  * one or two, since a customer's day rarely lines up with the provider's.
  */
 export function providerDatesInRange(rangeStart: Date, rangeEnd: Date, timeZone: string): string[] {
@@ -137,7 +137,7 @@ export function providerDatesInRange(rangeStart: Date, rangeEnd: Date, timeZone:
 }
 
 /**
- * Open slots that start within [rangeStart, rangeEnd) — e.g. one day on the
+ * Open slots that start within [rangeStart, rangeEnd) - e.g. one day on the
  * customer's calendar, which can straddle two of the provider's days.
  */
 export function computeSlotsInRange(params: ComputeSlotsInRangeParams): AvailableSlot[] {

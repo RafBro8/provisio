@@ -75,7 +75,7 @@ function offsetAt(instantMs: number, timeZone: string): number {
 
 /**
  * The UTC instant at which a timezone's wall clock reads the given date and
- * minute-of-day — or null if that wall time doesn't exist there (skipped by
+ * minute-of-day - or null if that wall time doesn't exist there (skipped by
  * a daylight-saving jump). A wall time that happens twice (when clocks go
  * back) resolves to the first occurrence.
  */
@@ -121,7 +121,7 @@ export function addDaysIso(date: string, days: number): string {
   return d.toISOString().slice(0, 10);
 }
 
-/** 0 (Sunday) – 6 (Saturday) for a calendar date — the same wherever you are. */
+/** 0 (Sunday) - 6 (Saturday) for a calendar date - the same wherever you are. */
 export function dayOfWeekIso(date: string): number {
   return new Date(`${date}T00:00:00Z`).getUTCDay();
 }

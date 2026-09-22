@@ -2,7 +2,7 @@ import { Schema, model, Types, type HydratedDocument } from "mongoose";
 import { isValidTimeZone } from "../utils/date";
 
 export interface IWorkingHoursBlock {
-  dayOfWeek: number; // 0 (Sunday) – 6 (Saturday)
+  dayOfWeek: number; // 0 (Sunday) - 6 (Saturday)
   startTime: string; // 24h "HH:mm", e.g. "09:00"
   endTime: string; // 24h "HH:mm", e.g. "17:00"
 }

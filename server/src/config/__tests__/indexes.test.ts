@@ -33,7 +33,7 @@ describe("assertBookingIndex", () => {
     expect(index?.unique).toBe(true);
   });
 
-  it("refuses when a non-unique index with the same name is in the way — the real-world failure", async () => {
+  it("refuses when a non-unique index with the same name is in the way - the real-world failure", async () => {
     // Exactly what happened to the long-lived dev database: the index was
     // first created without `unique`, and Mongoose won't replace an existing
     // index that has the same name.

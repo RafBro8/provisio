@@ -140,7 +140,7 @@ describe("bookings routes", () => {
 
       // The API won't let us book something this close through the normal
       // flow (it's within the availability grid's "now" filter for today),
-      // so create the appointment directly against the model — this is
+      // so create the appointment directly against the model - this is
       // exactly the kind of near-term edge case that's easier to set up
       // than to organically produce through the public API.
       const startTime = new Date(Date.now() + 60 * 60 * 1000); // 1 hour from now

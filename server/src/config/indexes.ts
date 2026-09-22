@@ -4,7 +4,7 @@ export const BOOKING_INDEX_NAME = "providerId_1_startTime_1";
 
 /**
  * Verifies the unique index that makes double-booking impossible actually
- * exists, and throws if it doesn't — so the server refuses to start rather
+ * exists, and throws if it doesn't - so the server refuses to start rather
  * than run without its main correctness guarantee.
  *
  * This exists because that guarantee failed silently once. The Appointment
@@ -37,7 +37,7 @@ export async function assertBookingIndex(): Promise<void> {
       : "it doesn't exist";
     throw new Error(
       `Refusing to start: the "${BOOKING_INDEX_NAME}" index on appointments must be unique ` +
-        `(scoped to status "booked") — ${found}. Without it, two customers can book the same slot. ` +
+        `(scoped to status "booked") - ${found}. Without it, two customers can book the same slot. ` +
         `This usually means the index was created before it was made unique. To fix: resolve any ` +
         `duplicate booked appointments, run db.appointments.dropIndex("${BOOKING_INDEX_NAME}"), ` +
         `then restart and the correct index will be built.`,

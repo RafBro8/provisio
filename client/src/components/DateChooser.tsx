@@ -10,8 +10,8 @@ interface DateChooserProps {
 }
 
 /**
- * The next week as a row of day chips — the common case is booking soon, and
- * this makes it one tap — plus a date input for anything further out.
+ * The next week as a row of day chips - the common case is booking soon, and
+ * this makes it one tap - plus a date input for anything further out.
  *
  * The chips are native radio inputs (visually hidden) rather than buttons:
  * arrow-key navigation comes for free, and it keeps the only
@@ -30,7 +30,7 @@ export function DateChooser({ value, onChange }: DateChooserProps) {
         {days.map((iso) => {
           const { weekday, day, full } = dayParts(iso);
           return (
-            // Styled from the label with :has(:checked) — a peer-* variant only
+            // Styled from the label with :has(:checked) - a peer-* variant only
             // reaches the input's siblings, not the text nested inside them.
             <label key={iso} className="group cursor-pointer">
               <input

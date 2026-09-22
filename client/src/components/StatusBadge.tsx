@@ -11,7 +11,7 @@ const STATUS_STYLES: Record<AppointmentStatus, string> = {
 
 /**
  * An appointment's status as a coloured pill. The DOM text stays the raw
- * lowercase status ("booked") and is capitalised with CSS only — the e2e
+ * lowercase status ("booked") and is capitalised with CSS only - the e2e
  * suite matches on that exact text.
  */
 export function StatusBadge({ status }: { status: AppointmentStatus }) {

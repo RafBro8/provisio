@@ -30,7 +30,7 @@ export async function registerTestUser(
   return { agent, id: res.body.user.id, email };
 }
 
-/** Midnight UTC N days from now — used as the target date for availability/booking tests. */
+/** Midnight UTC N days from now - used as the target date for availability/booking tests. */
 export function futureDate(daysFromNow: number): Date {
   const d = new Date();
   d.setUTCDate(d.getUTCDate() + daysFromNow);

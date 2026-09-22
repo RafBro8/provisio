@@ -17,7 +17,7 @@ function BrandMark() {
   );
 }
 
-// Nav links are visually uppercased via CSS only — text-transform doesn't
+// Nav links are visually uppercased via CSS only - text-transform doesn't
 // change the DOM text, so accessible names (and the e2e locators that match
 // on them) stay exactly as written here.
 const navLinkClass =
@@ -35,7 +35,7 @@ export function Layout() {
   return (
     <div className="flex min-h-screen flex-col bg-ground text-ink dark:bg-ground-dark dark:text-ink-dark">
       <header className="border-b border-rule dark:border-rule-dark">
-        {/* Wraps to a second row on narrow screens rather than overflowing —
+        {/* Wraps to a second row on narrow screens rather than overflowing -
             keeps every destination reachable without a hamburger menu. */}
         <nav className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-6 py-5 sm:px-10 sm:py-6">
           <Link to="/" className="flex items-center gap-2.5">
@@ -101,7 +101,7 @@ export function Layout() {
       <footer className="mt-auto">
         <div className="mx-auto max-w-7xl px-6 pb-12 sm:px-10">
           <div className="flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-6 text-sm text-faint dark:border-rule-dark dark:text-faint-dark">
-            <span>Provisio — a portfolio project</span>
+            <span>Provisio - a portfolio project</span>
             <div className="flex gap-7">
               <Link to="/providers" className="transition-colors hover:text-ink dark:hover:text-ink-dark">
                 Find a provider

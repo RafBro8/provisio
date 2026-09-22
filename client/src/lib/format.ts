@@ -12,7 +12,7 @@ export function formatDateTime(iso: string): string {
   });
 }
 
-/** Today on the viewer's own calendar, "YYYY-MM-DD" — not the UTC date, which is already tomorrow on a US evening. */
+/** Today on the viewer's own calendar, "YYYY-MM-DD" - not the UTC date, which is already tomorrow on a US evening. */
 export function todayIso(): string {
   const now = new Date();
   const month = String(now.getMonth() + 1).padStart(2, "0");
@@ -45,7 +45,7 @@ export function formatDate(iso: string): string {
 }
 
 /**
- * Adds whole days to a YYYY-MM-DD date string. Pure calendar arithmetic —
+ * Adds whole days to a YYYY-MM-DD date string. Pure calendar arithmetic -
  * UTC is only used internally so no daylight-saving shift can creep in.
  */
 export function addDaysIso(isoDate: string, days: number): string {

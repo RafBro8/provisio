@@ -1,7 +1,7 @@
 {
   "name": "provisio-server",
   "version": "1.0.0",
-  "description": "Provisio API — Express + TypeScript + MongoDB",
+  "description": "Provisio API - Express + TypeScript + MongoDB",
   "main": "dist/server.js",
   "scripts": {
     "dev": "tsx watch src/server.ts",

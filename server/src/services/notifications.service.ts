@@ -12,7 +12,7 @@ export async function notify(
 
 /**
  * Notifies both sides of a booking except whoever just performed the
- * action — so a customer cancelling notifies the provider, a provider
+ * action - so a customer cancelling notifies the provider, a provider
  * cancelling notifies the customer, and an admin acting on either party's
  * behalf notifies both of them.
  */

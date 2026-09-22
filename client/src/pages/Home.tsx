@@ -6,7 +6,7 @@ import { ArrowRight } from "../components/icons";
  * rather than buttons: it isn't operable, and the e2e suite locates real slots
  * with `main button[aria-pressed]` and a button named "Confirm booking", so
  * making these real controls would put decorative copies of them in the DOM.
- * Hidden from assistive tech — the surrounding copy already says everything
+ * Hidden from assistive tech - the surrounding copy already says everything
  * this picture says.
  */
 function BookingPreview() {
@@ -105,7 +105,7 @@ function BookingPreview() {
             <path d="M9.2 12.2l2 2 3.6-4" />
           </svg>
           <span className="text-[13px] leading-relaxed text-[#4c3b7a] dark:text-[#c6b5e8]">
-            Struck-through times are already taken — a slot is held the moment someone books it.
+            Struck-through times are already taken - a slot is held the moment someone books it.
           </span>
         </div>
 
@@ -131,7 +131,7 @@ const STEPS = [
 const BENEFITS = [
   {
     title: "Real availability",
-    body: "Open slots are derived from each provider's working hours and existing bookings — never a stale calendar someone forgot to update.",
+    body: "Open slots are derived from each provider's working hours and existing bookings - never a stale calendar someone forgot to update.",
   },
   {
     title: "No double bookings",
@@ -139,7 +139,7 @@ const BENEFITS = [
   },
   {
     title: "A policy that holds",
-    body: "Cancellations inside 24 hours are recorded as late — automatically, and identically for every booking.",
+    body: "Cancellations inside 24 hours are recorded as late - automatically, and identically for every booking.",
   },
 ];
 
@@ -147,7 +147,7 @@ export function Home() {
   return (
     <div className="relative">
       {/* One restrained warm glow behind the preview card, rather than a
-          page-wide wash — keeps the gradient feeling like an accent. */}
+          page-wide wash - keeps the gradient feeling like an accent. */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-40 -right-72 hidden h-[700px] w-[760px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(126,20,255,0.10)_0%,rgba(71,191,255,0.05)_42%,rgba(250,248,244,0)_70%)] lg:block dark:bg-[radial-gradient(ellipse_at_center,rgba(126,20,255,0.20)_0%,rgba(71,191,255,0.09)_44%,rgba(22,19,28,0)_70%)]"
@@ -162,7 +162,7 @@ export function Home() {
           <div className="h-[3px] w-42 rounded-sm bg-gradient-to-r from-brand to-brand-2" />
 
           <p className="max-w-xl text-lg leading-relaxed text-muted dark:text-muted-dark sm:text-[1.22rem]">
-            Provisio is a scheduling platform for consultants, coaches, and tutors — real availability,
+            Provisio is a scheduling platform for consultants, coaches, and tutors - real availability,
             automatic conflict prevention, and a clear cancellation policy.
           </p>
 

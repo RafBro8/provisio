@@ -28,7 +28,7 @@ jobs:
         run: npm ci
 
       # Satisfies the required env vars (JWT_SECRET, CLIENT_ORIGIN, etc.) the
-      # same way a developer would locally — no CI-specific config needed.
+      # same way a developer would locally - no CI-specific config needed.
       # The Mongo URI in here is unused by the test suite (it runs against
       # mongodb-memory-server) but must still be present.
       - name: Set up environment
