@@ -101,7 +101,14 @@ export function Layout() {
       <footer className="mt-auto">
         <div className="mx-auto max-w-7xl px-6 pb-12 sm:px-10">
           <div className="flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-6 text-sm text-faint dark:border-rule-dark dark:text-faint-dark">
-            <span>Provisio - a portfolio project</span>
+            {/* Anybody who lands here should know in one glance that this
+                is a demonstration, not a service they can really book on. */}
+            <span className="flex items-center gap-2">
+              <span className="rounded-full border border-rule px-2 py-0.5 font-mono text-[9.5px] tracking-[0.08em] uppercase dark:border-rule-dark">
+                Demo site
+              </span>
+              Provisio
+            </span>
             <div className="flex gap-7">
               <Link to="/providers" className="transition-colors hover:text-ink dark:hover:text-ink-dark">
                 Find a provider
